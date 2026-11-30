@@ -2,7 +2,7 @@ using System;
 
 class Palindromo
 {
-    public void Ejecutar()
+    public void ejecutar()
     {
         string frase;
         do

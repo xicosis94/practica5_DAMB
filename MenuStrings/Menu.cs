@@ -1,5 +1,3 @@
-using Practica_V;
-
 public class Menu
 {
     private DatosMenu datosMenu = new DatosMenu();
@@ -29,27 +27,32 @@ public class Menu
                         Console.WriteLine("Saliendo del programa...");
                         break;
                     case 1:
-                        new Palindromo().Ejecutar();
+                        new Palindromo().ejecutar();
                         break;
                     case 2:
-                        new MayusculasMinusculas().Ejecutar();
+                        new MayusculasMinusculas().ejecutar();
                         break;
                     case 3:
-                        new Devolver_ocurrencias().Ejecutar();
+                        new DevolverOcurrencias().ejecutar();
                         break;
                     case 4:
-                        new Repetition().Ejecutar();
+                        new RepetirFrases().ejecutar();
                         break;
                     case 5:
-                    //falta escribir código para que funcione
                         String texto;
-                        Console.WriteLine("Introduzca el texto que quiere transformar:");
+                        Console.WriteLine("Introduzca el texto que quiere modificar: ");
                         texto=Console.ReadLine();
-                        new TransformadorTexto().Ejercicio(texto);
+                        string resultado1= new StringDuplicarLetras().ejecutar(texto);
+                        Console.WriteLine(resultado1);
                         break;
                     case 6:
-                    //falta escribir código para que funcione
-                        //new StringOperations().Ejecutar();
+                        String frase,eliminacion;
+                        Console.WriteLine("Introduzca el texto que quiere transformar: ");
+                        frase=Console.ReadLine();
+                        Console.WriteLine("Ingrese lo que quiere eliminar del texto introducido anteriormente: ");
+                        eliminacion=Console.ReadLine();
+                        string resultado2 = new BorrarApariciones().ejecutar(frase,eliminacion);
+                        Console.WriteLine(resultado2);
                         break;
                     default:
                         Console.WriteLine("Opción no válida. Por favor, seleccione una opción del menú.");

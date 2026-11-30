@@ -1,10 +1,8 @@
 using System;
 
-namespace Practica_V;
-
-public class Devolver_ocurrencias
+public class DevolverOcurrencias
 {
-    public void Ejecutar()
+    public void ejecutar()
     {
         Console.Write("Introduce un texto: ");
         string texto = Console.ReadLine()!;

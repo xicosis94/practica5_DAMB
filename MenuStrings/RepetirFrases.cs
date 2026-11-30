@@ -1,8 +1,8 @@
 using System;
 
-class Repetition
+class RepetirFrases
 {
-    public void Ejecutar()
+    public void ejecutar()
     {
         Console.WriteLine("Introduce el primer texto:");
         string texto1 = Console.ReadLine();

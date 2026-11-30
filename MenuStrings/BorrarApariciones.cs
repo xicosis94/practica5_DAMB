@@ -2,11 +2,11 @@ using System;
 using System.Text;
 
 
-public class StringOperations
+public class BorrarApariciones
 {
     /// <summary>
     /// </summary>
-    public string Ejecutar(string texto, string subcadena, StringComparison comparacion = StringComparison.Ordinal)
+    public string ejecutar(string texto, string subcadena, StringComparison comparacion = StringComparison.Ordinal)
     {
         if (string.IsNullOrEmpty(texto) || string.IsNullOrEmpty(subcadena))
             return texto ?? string.Empty;

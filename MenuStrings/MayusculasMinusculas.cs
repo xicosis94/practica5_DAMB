@@ -2,7 +2,7 @@ using System;
 
 class MayusculasMinusculas
 {
-    public void Ejecutar()
+    public void ejecutar()
     {
         Console.Write("Introduce una frase: ");
         string frase = Console.ReadLine();

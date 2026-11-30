@@ -2,9 +2,9 @@ using System;
 using System.Text;
 
 
-public class TransformadorTexto
+public class StringDuplicarLetras
 {
-    public string Ejercicio(string texto)
+    public string ejecutar(string texto)
     {
         if (string.IsNullOrEmpty(texto))
             return texto;
