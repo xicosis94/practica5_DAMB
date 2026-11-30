@@ -1,8 +1,8 @@
 using System;
 
-class eliminarDecimales
+class EliminarDecimales
 {
-    public void eliminarDec()
+    public void ejecutar()
     {
         double numero;
 

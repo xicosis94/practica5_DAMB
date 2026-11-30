@@ -2,7 +2,7 @@ using System;
 
 class RedondearAlza
 {
-    public void alza()
+    public void ejecutar()
     {
         double numero;
         do

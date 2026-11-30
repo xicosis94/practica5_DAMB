@@ -1,8 +1,8 @@
 using System;
 
-public class Ecuacion_segundoGrado
+public class EcuacionSegundoGrado
 {
-    public void Ejecutar()
+    public void ejecutar()
     {
         Console.Write("Introduce el coeficiente a: ");
         double a = double.Parse(Console.ReadLine()!);

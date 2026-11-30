@@ -27,13 +27,13 @@
                         Console.WriteLine("Saliendo del programa...");
                         break;
                     case 1:
-                        new RedondearAlza().alza();
+                        new RedondearAlza().ejecutar();
                         break;
                     case 2:
-                        new eliminarDecimales().eliminarDec();
+                        new EliminarDecimales().ejecutar();
                         break;
                     case 3:
-                        new Ecuacion_segundoGrado().Ejecutar();
+                        new EcuacionSegundoGrado().ejecutar();
                         break;
                     default:
                         Console.WriteLine("Opción no válida. Por favor, seleccione una opción del menú.");
