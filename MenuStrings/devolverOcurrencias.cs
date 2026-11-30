@@ -4,7 +4,7 @@ namespace Practica_V;
 
 public class Devolver_ocurrencias
 {
-    public static void Ejecutar()
+    public void Ejecutar()
     {
         Console.Write("Introduce un texto: ");
         string texto = Console.ReadLine()!;

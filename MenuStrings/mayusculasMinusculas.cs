@@ -1,8 +1,8 @@
 using System;
 
-class Program
+class MayusculasMinusculas
 {
-    static void Main()
+    public void Ejecutar()
     {
         Console.Write("Introduce una frase: ");
         string frase = Console.ReadLine();

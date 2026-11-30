@@ -2,7 +2,7 @@ using System;
 
 class Repetition
 {
-    static void StringRepeticion()
+    public void Ejecutar()
     {
         Console.WriteLine("Introduce el primer texto:");
         string texto1 = Console.ReadLine();
