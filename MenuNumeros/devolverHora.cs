@@ -1,7 +1,7 @@
 using System;
 public class devolverHora
 {
-    public static void Ejecutar()
+    public void Ejecutar()
     {
         Console.Write("Introduce los segundos: ");
         int totalSegundos = int.Parse(Console.ReadLine()!);

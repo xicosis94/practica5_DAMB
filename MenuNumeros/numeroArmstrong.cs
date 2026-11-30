@@ -1,8 +1,8 @@
 using System;
 
-public static class NumeroArmstrong
+public class NumeroArmstrong
 {
-    public static bool EsNumeroArmstrong(int numero)
+    public bool Ejecutar(int numero)
     {
         if (numero < 0)
             return false;

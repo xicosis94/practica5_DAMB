@@ -1,8 +1,8 @@
 using System;
 
-class Program
+class CalcularFactorial
 {
-    static void Main()
+    public void Ejecutar()
     {
         int n;
 

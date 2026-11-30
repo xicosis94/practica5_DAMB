@@ -1,8 +1,8 @@
 using System;
 
-class Primo
+class calcularPrimo
 {
-    static void calcularPrimo()
+    public void Ejecutar()
     {
         // Entorno
         int numero;

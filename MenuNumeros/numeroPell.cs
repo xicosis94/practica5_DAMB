@@ -1,8 +1,8 @@
 using System;
 
-class Pell
+class numeroPell
 {
-    static void numeroPell()
+    public void Ejecutar()
     {
         int numero = 0;
         int anterior = 1;
