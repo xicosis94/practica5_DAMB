@@ -2,7 +2,7 @@ using System;
 
 class Media
 {
-    static void calcularMedia()
+    public void Ejecutar()
     {
         int[] numeros = new int[5];
         int suma = 0;

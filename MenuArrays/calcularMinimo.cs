@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 
-class Program
+class CalcularMinimo
 {
-    static void Main()
+    public void Ejecutar()
     {
         List<int> numeros = new List<int>();
         int numero;

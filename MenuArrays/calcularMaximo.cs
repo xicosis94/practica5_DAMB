@@ -2,7 +2,7 @@
 using System.Collections;
 class Maximo
 {
-    static void calcularMaximo()
+    public void Ejecutar()
     {
         /* Usamos arraylist para que el usuario introduzca numeros hasta que
         * quiera, y luego calculamos el maximo de esos numeros.

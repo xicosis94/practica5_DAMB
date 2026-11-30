@@ -1,5 +1,5 @@
-using System.Globalization;
-using Practica_V;
+using System;
+
 Console.WriteLine("Elige un programa:");
 Console.WriteLine("1. Calcular Máximo");
 Console.WriteLine("2. Calcular Minimo");
@@ -15,25 +15,25 @@ string? opcion = Console.ReadLine();
 switch (opcion)
 {
     case "1":
-        calcularMaximo.Ejecutar();
+        new Maximo().Ejecutar();
         break;
     case "2":
-        calcularMinimo.Ejecutar();
+        new CalcularMinimo().Ejecutar();
         break;
     case "3":
-        calcularMediana.Ejecutar();
+        new Array_mediana().Ejecutar();
         break;
     case "4":
-        calcularMedia.Ejecutar();
+        new Media().Ejecutar();
         break;
     case "5":
-        ordenarMenorMayor.Ejecutar();
+        new ordenarMenorMayor().Ejecutar();
         break;
     case "6":
-       calcularDesviacionTipica.Ejecutar();
+        new ArrayOperations().Ejecutar();
         break;
     case "7":
-       cambioBinarizacion.Ejecutar();
+        new CambioBinario().Ejecutar();
         break;
     default:
         Console.WriteLine("Opción no válida.");

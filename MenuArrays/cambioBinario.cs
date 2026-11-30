@@ -3,7 +3,7 @@ using System.Collections;
 
 class CambioBinario
 {
-    static void cambioBinario()
+    public void Ejecutar()
     {
         string validacion;
         int numero;

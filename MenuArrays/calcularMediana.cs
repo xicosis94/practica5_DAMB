@@ -1,10 +1,9 @@
 using System;
 
-namespace Practica_V;
 
 public class Array_mediana
 {
-    public static void Ejecutar()
+    public void Ejecutar()
     {
         Console.Write("¿Cuántos números vas a introducir?: ");
         int n = int.Parse(Console.ReadLine()!);

@@ -1,11 +1,9 @@
 using System;
 using System.Collections.Generic;
 
-namespace Practica_V;
-
-public static class ordenarMenorMayor
+public class ordenarMenorMayor
 {
-    public static void Ejecutar()
+    public void Ejecutar()
     {
         List<int> listaTemporal = new List<int>();
         string entrada;
@@ -49,7 +47,7 @@ public static class ordenarMenorMayor
         Console.WriteLine(string.Join(", ", numeros));
     }
 
-    public static int[] Ordenar(int[] numeros)
+    private int[] Ordenar(int[] numeros)
     {
         if (numeros == null)
             throw new ArgumentNullException(nameof(numeros));
