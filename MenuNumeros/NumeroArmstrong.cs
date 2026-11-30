@@ -2,7 +2,7 @@ using System;
 
 public class NumeroArmstrong
 {
-    public bool Ejecutar(int numero)
+    public bool ejecutar(int numero)
     {
         if (numero < 0)
             return false;

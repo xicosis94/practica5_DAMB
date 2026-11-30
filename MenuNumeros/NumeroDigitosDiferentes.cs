@@ -2,12 +2,12 @@
 using System;
 using System.Collections.Generic;
 
-public class NumeroOperations
+public class NumeroDigitosDiferente
 {
     /// <summary>
     /// Devuelve true si todos los dígitos del número son diferentes; en caso contrario, false.
     /// </summary>
-    public bool Ejecutar(long numero)
+    public bool ejecutar(long numero)
     {
         string digitos = Math.Abs(numero).ToString();
         HashSet<char> vistos = new HashSet<char>();

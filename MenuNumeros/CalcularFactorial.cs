@@ -2,7 +2,7 @@ using System;
 
 class CalcularFactorial
 {
-    public void Ejecutar()
+    public void ejecutar()
     {
         int n;
 

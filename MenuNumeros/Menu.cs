@@ -27,22 +27,22 @@ public class Menu
                         Console.WriteLine("Saliendo del programa...");
                         break;
                     case 1:
-                        new calcularPrimo().Ejecutar();
+                        new CalcularPrimo().ejecutar();
                         break;
                     case 2:
-                        new CalcularFactorial().Ejecutar();
+                        new CalcularFactorial().ejecutar();
                         break;
                     case 3:
-                        new devolverHora().Ejecutar();
+                        new DevolverHora().ejecutar();
                         break;
                     case 4:
-                        new numeroPell().Ejecutar();
+                        new NumeroPell().ejecutar();
                         break;
                     case 5:
                         Console.WriteLine("Ingrese un número para verificar si es un número de Armstrong:");
                         if(int.TryParse(Console.ReadLine(), out int numero))
                         {
-                            new NumeroArmstrong().Ejecutar(numero);
+                            new NumeroArmstrong().ejecutar(numero);
                         }
                         else
                         {
@@ -55,7 +55,7 @@ public class Menu
                         Console.WriteLine("Ingrese un número para comprobar que sus dígitos sean diferentes entre sí: ");
                         if(int.TryParse(Console.ReadLine(), out int numeroDiferente))
                         {
-                            new NumeroOperations().Ejecutar(numeroDiferente);
+                            new NumeroDigitosDiferentes().ejecutar(numeroDiferente);
                         }
                         else
                         {
