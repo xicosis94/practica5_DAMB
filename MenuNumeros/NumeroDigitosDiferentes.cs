@@ -2,7 +2,7 @@
 using System;
 using System.Collections.Generic;
 
-public class NumeroDigitosDiferente
+public class NumeroDigitosDiferentes
 {
     /// <summary>
     /// Devuelve true si todos los dígitos del número son diferentes; en caso contrario, false.
